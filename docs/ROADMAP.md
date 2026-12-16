@@ -7,19 +7,22 @@ This roadmap prioritises a stable foundation over a large feature list.
 - [x] Create a clean repository.
 - [x] Document the system boundaries and responsibilities.
 - [x] Define the first end-to-end prototype.
-- [ ] Confirm the exact ESP32 board.
+- [x] Identify both photographed boards as ESP32-S2 family modules.
 - [ ] Confirm Flipper firmware target and available build workflow.
 
 ## Stage 1 — Hardware and connection proof
 
-- [ ] Select the correct ESP32 toolchain and board configuration.
-- [ ] Define and document UART wiring and safe power expectations.
-- [ ] Implement a minimal versioned serial handshake.
+- [x] Select ESP-IDF 5.x with ESP32-S2 target for the shared firmware base.
+- [ ] Verify each carrier board's flash size and boot/USB procedure.
+- [ ] Verify and document UART wiring and safe power expectations for each board.
+- [x] Draft a bounded, versioned serial protocol.
+- [ ] Implement and test the serial handshake after UART pins are verified.
 - [ ] Show ESP32 connection/ready status on the Flipper.
 - [ ] Test disconnect, reconnect, and malformed-message handling.
 
 ## Stage 2 — Local lobby
 
+- [x] Add initial ESP32 SoftAP and browser landing-page source.
 - [ ] Start and stop the Wi-Fi session from the Flipper.
 - [ ] Serve a minimal mobile-friendly join page.
 - [ ] Allow a player to enter a display name.
